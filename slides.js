@@ -323,5 +323,15 @@ window.SLIDES = [
   "Slide322.JPG",
   "Slide323.JPG",
   "Slide324.JPG",
-  "Slide325.JPG"
+  "Slide325.JPG",
+  "Slide326.jpg",
+  "Slide327.jpg",
+  "Slide328.jpg",
+  "Slide329.jpg",
+  "Slide330.jpg",
+  "Slide331.jpg",
+  "Slide332.jpg",
+  "Slide333.jpg",
+  "Slide334.jpg",
+  "Slide335.jpg"
 ];
